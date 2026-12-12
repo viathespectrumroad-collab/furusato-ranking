@@ -1,0 +1,1381 @@
+{
+ "schema": 3,
+ "generated_for": "2026-12-12",
+ "site": "https://viathespectrumroad-collab.github.io/furusato-ranking/",
+ "site_name": "モノ価格ログ",
+ "tagline": "安いものを探す前に、安いかどうかを確かめる。",
+ "target_share_pct": {
+  "guide": 40,
+  "timing": 30,
+  "rank": 20,
+  "sale": 10
+ },
+ "freshness_days": {
+  "timing": 1
+ },
+ "type_names": {
+  "guide": "商品選び・課題解決",
+  "timing": "買い時・価格分析",
+  "rank": "比較・ランキング",
+  "sale": "セール攻略・買い物術"
+ },
+ "selection_rule": "1) ブログの記事一覧(下書き含む)から、briefs の id が utm_campaign=<id> として出てくる企画を『書き済み』とする(singleは item/<slug>/ も見る)。2) 書き済みの記事数を種類別に数え、目標配分(target_share_pct)との不足が最も大きい種類を選ぶ(同点は guide, timing, rank, sale の順)。3) その種類の書き済みでない企画から priority が小さい順に1つ選ぶ。なければ次に不足の大きい種類へ。4) 買い時型(timing)は鮮度が命: brief の valid_until(生成の翌日)を、今日の日付(日本時間)が過ぎていたら、その企画は選ばない(古い値段で書かない)。全部過ぎていたら、登録せずに報告して終わる。登録した下書きは、記録日の翌日までに公開しないと誤りになる、と最後の報告に書く。",
+ "briefs": [
+  {
+   "id": "guide-cat-food-under-10000",
+   "type": "guide",
+   "priority": -160.0,
+   "title_hint": "「コーヒー 豆のまま 1kg」が3,080円→1,460円。1万円以下の食品・飲料は、買う日で1,620円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/food/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-food-under-10000&utm_content=end",
+   "landing_label": "1万円以下の食品・飲料の一覧を見る",
+   "landing_items": 160,
+   "brief": "blog-kit/brief/guide-cat-food-under-10000.json"
+  },
+  {
+   "id": "guide-cat-daily-under-10000",
+   "type": "guide",
+   "priority": -128.0,
+   "title_hint": "「Raffi ラフィー シャンプー」が4,800円→2,400円。1万円以下の日用品・ベビーは、買う日で2,400円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/daily/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-daily-under-10000&utm_content=end",
+   "landing_label": "1万円以下の日用品・ベビーの一覧を見る",
+   "landing_items": 128,
+   "brief": "blog-kit/brief/guide-cat-daily-under-10000.json"
+  },
+  {
+   "id": "guide-cat-kitchen-under-10000",
+   "type": "guide",
+   "priority": -75.0,
+   "title_hint": "「ノンフライヤー 4.5L/6.3…」、高い日は13,980円、安い日は5,980円。差は8,000円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/kitchen/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-kitchen-under-10000&utm_content=end",
+   "landing_label": "1万円以下のキッチン・生活家電の一覧を見る",
+   "landing_items": 75,
+   "brief": "blog-kit/brief/guide-cat-kitchen-under-10000.json"
+  },
+  {
+   "id": "guide-cat-pc-under-10000",
+   "type": "guide",
+   "priority": -67.0,
+   "title_hint": "「fanxiang SSD」、高い日は13,980円、安い日は7,780円。差は6,200円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/pc/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-pc-under-10000&utm_content=end",
+   "landing_label": "1万円以下のパソコン・周辺機器の一覧を見る",
+   "landing_items": 67,
+   "brief": "blog-kit/brief/guide-cat-pc-under-10000.json"
+  },
+  {
+   "id": "guide-cat-furniture-under-10000",
+   "type": "guide",
+   "priority": -66.0,
+   "title_hint": "「枕 肩こり 首こり まくら」が9,880円→4,139円。1万円以下の家具・インテリアは、買う日で5,741円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/furniture/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-furniture-under-10000&utm_content=end",
+   "landing_label": "1万円以下の家具・インテリアの一覧を見る",
+   "landing_items": 66,
+   "brief": "blog-kit/brief/guide-cat-furniture-under-10000.json"
+  },
+  {
+   "id": "guide-type-bedding-under-10000",
+   "type": "guide",
+   "priority": -52.0,
+   "title_hint": "「枕 肩こり 首こり まくら」、高い日は9,880円、安い日は4,139円。差は5,741円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/bedding/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-bedding-under-10000&utm_content=end",
+   "landing_label": "1万円以下の寝具(布団・枕・マットレス)の一覧を見る",
+   "landing_items": 52,
+   "brief": "blog-kit/brief/guide-type-bedding-under-10000.json"
+  },
+  {
+   "id": "guide-cat-sports-under-10000",
+   "type": "guide",
+   "priority": -48.0,
+   "title_hint": "1万円以下のスポーツ・アウトドアで、3,000円損しない買い方。「自動停止 電動空気入れ」は5,680円の日も2,680円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/sports/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-sports-under-10000&utm_content=end",
+   "landing_label": "1万円以下のスポーツ・アウトドアの一覧を見る",
+   "landing_items": 48,
+   "brief": "blog-kit/brief/guide-cat-sports-under-10000.json"
+  },
+  {
+   "id": "guide-cat-season-under-10000",
+   "type": "guide",
+   "priority": -35.0,
+   "title_hint": "「ネッククーラー ペルチェ冷却プレ…」、高い日は6,980円、安い日は4,953円。差は2,027円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/season/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-season-under-10000&utm_content=end",
+   "landing_label": "1万円以下の空調・季節家電の一覧を見る",
+   "landing_items": 35,
+   "brief": "blog-kit/brief/guide-cat-season-under-10000.json"
+  },
+  {
+   "id": "guide-type-shoes-under-10000",
+   "type": "guide",
+   "priority": -32.0,
+   "title_hint": "1万円以下のシューズ・スニーカーで、4,520円損しない買い方。「ナイキ エア マックス エクシー」は12,100円の日も7,580円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/shoes/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-shoes-under-10000&utm_content=end",
+   "landing_label": "1万円以下のシューズ・スニーカーの一覧を見る",
+   "landing_items": 32,
+   "brief": "blog-kit/brief/guide-type-shoes-under-10000.json"
+  },
+  {
+   "id": "guide-cat-beauty-under-10000",
+   "type": "guide",
+   "priority": -29.0,
+   "title_hint": "「筋膜リリース ガン」が3,980円→1,960円。1万円以下の美容・健康は、買う日で2,020円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/beauty/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-beauty-under-10000&utm_content=end",
+   "landing_label": "1万円以下の美容・健康の一覧を見る",
+   "landing_items": 29,
+   "brief": "blog-kit/brief/guide-cat-beauty-under-10000.json"
+  },
+  {
+   "id": "guide-cat-tv-under-10000",
+   "type": "guide",
+   "priority": -22.0,
+   "title_hint": "1万円以下のテレビ・モニターで、4,010円損しない買い方。「1位受賞 ベビーゲート 自立式」は12,990円の日も8,980円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/tv/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-tv-under-10000&utm_content=end",
+   "landing_label": "1万円以下のテレビ・モニターの一覧を見る",
+   "landing_items": 22,
+   "brief": "blog-kit/brief/guide-cat-tv-under-10000.json"
+  },
+  {
+   "id": "guide-type-detergent-under-10000",
+   "type": "guide",
+   "priority": -21.0,
+   "title_hint": "「食洗機 洗剤 タブレット」、高い日は8,420円、安い日は3,830円。差は4,590円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/detergent/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-detergent-under-10000&utm_content=end",
+   "landing_label": "1万円以下の洗剤の一覧を見る",
+   "landing_items": 21,
+   "brief": "blog-kit/brief/guide-type-detergent-under-10000.json"
+  },
+  {
+   "id": "guide-type-washer-under-10000",
+   "type": "guide",
+   "priority": -21.0,
+   "title_hint": "1万円以下の洗濯機・乾燥機で、4,590円損しない買い方。「食洗機 洗剤 タブレット」は8,420円の日も3,830円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/washer/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-washer-under-10000&utm_content=end",
+   "landing_label": "1万円以下の洗濯機・乾燥機の一覧を見る",
+   "landing_items": 21,
+   "brief": "blog-kit/brief/guide-type-washer-under-10000.json"
+  },
+  {
+   "id": "guide-type-fan-under-10000",
+   "type": "guide",
+   "priority": -19.0,
+   "title_hint": "1万円以下の扇風機・サーキュレーターで、2,027円損しない買い方。「ネッククーラー ペルチェ冷却プレ…」は6,980円の日も4,953円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/fan/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-fan-under-10000&utm_content=end",
+   "landing_label": "1万円以下の扇風機・サーキュレーターの一覧を見る",
+   "landing_items": 19,
+   "brief": "blog-kit/brief/guide-type-fan-under-10000.json"
+  },
+  {
+   "id": "guide-cat-tools-under-10000",
+   "type": "guide",
+   "priority": -18.0,
+   "title_hint": "1万円以下の工具・DIYで、2,420円損しない買い方。「遮光カーテン 遮光2級」は8,470円の日も6,050円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/tools/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-tools-under-10000&utm_content=end",
+   "landing_label": "1万円以下の工具・DIYの一覧を見る",
+   "landing_items": 18,
+   "brief": "blog-kit/brief/guide-cat-tools-under-10000.json"
+  },
+  {
+   "id": "guide-type-health-under-10000",
+   "type": "guide",
+   "priority": -17.0,
+   "title_hint": "1万円以下の血圧計・体重計で、1,592円損しない買い方。「血圧計 上腕式 ホースレス」は5,981円の日も4,389円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/health/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-health-under-10000&utm_content=end",
+   "landing_label": "1万円以下の血圧計・体重計の一覧を見る",
+   "landing_items": 17,
+   "brief": "blog-kit/brief/guide-type-health-under-10000.json"
+  },
+  {
+   "id": "guide-type-kettle-under-10000",
+   "type": "guide",
+   "priority": -17.0,
+   "title_hint": "1万円以下の電気ケトルで、1,764円損しない買い方。「象印マホービン CK-VB15-…」は7,700円の日も5,936円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/kettle/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-kettle-under-10000&utm_content=end",
+   "landing_label": "1万円以下の電気ケトルの一覧を見る",
+   "landing_items": 17,
+   "brief": "blog-kit/brief/guide-type-kettle-under-10000.json"
+  },
+  {
+   "id": "guide-cat-fashion-under-10000",
+   "type": "guide",
+   "priority": -14.0,
+   "title_hint": "「ニューバランス スニーカー」が9,990円→7,470円。1万円以下の時計・ファッションは、買う日で2,520円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/fashion/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-fashion-under-10000&utm_content=end",
+   "landing_label": "1万円以下の時計・ファッションの一覧を見る",
+   "landing_items": 14,
+   "brief": "blog-kit/brief/guide-cat-fashion-under-10000.json"
+  },
+  {
+   "id": "guide-type-monitor-under-10000",
+   "type": "guide",
+   "priority": -14.0,
+   "title_hint": "「Roland ローランド」、高い日は11,492円、安い日は8,240円。差は3,252円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/monitor/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-monitor-under-10000&utm_content=end",
+   "landing_label": "1万円以下のモニター・ディスプレイの一覧を見る",
+   "landing_items": 14,
+   "brief": "blog-kit/brief/guide-type-monitor-under-10000.json"
+  },
+  {
+   "id": "guide-type-router-under-10000",
+   "type": "guide",
+   "priority": -13.0,
+   "title_hint": "1万円以下のWi-Fiルーターで、1,740円損しない買い方。「自動給餌器 猫 犬用」は6,680円の日も4,940円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/router/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-router-under-10000&utm_content=end",
+   "landing_label": "1万円以下のWi-Fiルーターの一覧を見る",
+   "landing_items": 13,
+   "brief": "blog-kit/brief/guide-type-router-under-10000.json"
+  },
+  {
+   "id": "guide-cat-audio-under-10000",
+   "type": "guide",
+   "priority": -12.0,
+   "title_hint": "1万円以下のオーディオ・カメラで、5,320円損しない買い方。「自動給餌器 猫 犬 カメラ付き」は10,800円の日も5,480円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/audio/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-audio-under-10000&utm_content=end",
+   "landing_label": "1万円以下のオーディオ・カメラの一覧を見る",
+   "landing_items": 12,
+   "brief": "blog-kit/brief/guide-cat-audio-under-10000.json"
+  },
+  {
+   "id": "guide-type-cooker-under-10000",
+   "type": "guide",
+   "priority": -12.0,
+   "title_hint": "「ノンフライヤー 4.5L/6.3…」が13,980円→5,980円。1万円以下の調理家電は、買う日で8,000円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/cooker/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-cooker-under-10000&utm_content=end",
+   "landing_label": "1万円以下の調理家電の一覧を見る",
+   "landing_items": 12,
+   "brief": "blog-kit/brief/guide-type-cooker-under-10000.json"
+  },
+  {
+   "id": "guide-type-beer-under-10000",
+   "type": "guide",
+   "priority": -10.0,
+   "title_hint": "「アサヒ スーパードライ 缶」、高い日は9,498円、安い日は8,548円。差は950円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/beer/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-type-beer-under-10000&utm_content=end",
+   "landing_label": "1万円以下のビール・ウイスキーの一覧を見る",
+   "landing_items": 10,
+   "brief": "blog-kit/brief/guide-type-beer-under-10000.json"
+  },
+  {
+   "id": "guide-cat-daily-under-5000",
+   "type": "guide",
+   "priority": 9924.0,
+   "title_hint": "「Raffi ラフィー シャンプー」、高い日は4,800円、安い日は2,400円。差は2,400円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/daily/under-5000/?utm_source=hatena&utm_medium=blog&utm_campaign=guide-cat-daily-under-5000&utm_content=end",
+   "landing_label": "5,000円以下の日用品・ベビーの一覧を見る",
+   "landing_items": 76,
+   "brief": "blog-kit/brief/guide-cat-daily-under-5000.json"
+  },
+  {
+   "id": "rank-cat-kitchen-under-10000",
+   "type": "rank",
+   "priority": -75.0,
+   "title_hint": "1万円以下のキッチン・生活家電の値下がり、「下げ幅」1位は買い時ではなかった。直近30日、いつもより安い順TOP3(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/kitchen/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=rank-cat-kitchen-under-10000&utm_content=end",
+   "landing_label": "1万円以下のキッチン・生活家電の一覧を見る",
+   "landing_items": 75,
+   "brief": "blog-kit/brief/rank-cat-kitchen-under-10000.json"
+  },
+  {
+   "id": "rank-all",
+   "type": "rank",
+   "priority": 1026926.0,
+   "title_hint": "楽天市場の値下がり、「下げ幅」1位は買い時ではなかった。直近14日、いつもより安い順TOP5(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/today/?utm_source=hatena&utm_medium=blog&utm_campaign=rank-all&utm_content=end",
+   "landing_label": "楽天市場の一覧を見る",
+   "landing_items": 3074,
+   "brief": "blog-kit/brief/rank-all.json"
+  },
+  {
+   "id": "sale-audit-202612",
+   "type": "sale",
+   "priority": 0,
+   "title_hint": "楽天の「値下がり」127件のうち、42件は元の値段に戻っただけに見える(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/today/?utm_source=hatena&utm_medium=blog&utm_campaign=sale-audit-202612&utm_content=end",
+   "landing_label": "今日の値下がり・底値更新を見る",
+   "landing_items": 127,
+   "brief": "blog-kit/brief/sale-audit-202612.json"
+  },
+  {
+   "id": "sale-half-202612",
+   "type": "sale",
+   "priority": 1,
+   "title_hint": "楽天の「半額」表示、半分だけ信じていい?値下がり18商品の過去価格で確かめた(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/today/?utm_source=hatena&utm_medium=blog&utm_campaign=sale-half-202612&utm_content=end",
+   "landing_label": "今日の値下がり・底値更新を見る",
+   "landing_items": 18,
+   "brief": "blog-kit/brief/sale-half-202612.json"
+  },
+  {
+   "id": "sale-weekly-2026-12-12",
+   "type": "sale",
+   "priority": 9,
+   "title_hint": "【2026年12月】今週の値下がり5選｜価格推移で見る買い時まとめ",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/today/?utm_source=hatena&utm_medium=blog&utm_campaign=sale-weekly-2026-12-12&utm_content=end",
+   "landing_label": "今日の値下がり・底値更新を見る",
+   "landing_items": 3074,
+   "brief": "blog-kit/brief/sale-weekly-2026-12-12.json"
+  },
+  {
+   "id": "timing-wait-storage-2026Q4",
+   "type": "timing",
+   "priority": 1.346,
+   "title_hint": "SSD・HDD・NAS、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/storage/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-storage-2026Q4&utm_content=end",
+   "landing_label": "SSD・HDD・NASの価格推移・買い時の一覧を見る",
+   "landing_items": 154,
+   "brief": "blog-kit/brief/timing-wait-storage-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-router-2026Q4",
+   "type": "timing",
+   "priority": 1.391,
+   "title_hint": "Wi-Fiルーター、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/router/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-router-2026Q4&utm_content=end",
+   "landing_label": "Wi-Fiルーターの価格推移・買い時の一覧を見る",
+   "landing_items": 109,
+   "brief": "blog-kit/brief/timing-wait-router-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-cooker-2026Q4",
+   "type": "timing",
+   "priority": 1.4020000000000001,
+   "title_hint": "調理家電、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/cooker/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-cooker-2026Q4&utm_content=end",
+   "landing_label": "調理家電の価格推移・買い時の一覧を見る",
+   "landing_items": 98,
+   "brief": "blog-kit/brief/timing-wait-cooker-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-washer-2026Q4",
+   "type": "timing",
+   "priority": 1.405,
+   "title_hint": "洗濯機・乾燥機、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/washer/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-washer-2026Q4&utm_content=end",
+   "landing_label": "洗濯機・乾燥機の価格推移・買い時の一覧を見る",
+   "landing_items": 95,
+   "brief": "blog-kit/brief/timing-wait-washer-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-bedding-2026Q4",
+   "type": "timing",
+   "priority": 1.405,
+   "title_hint": "寝具(布団・枕・マットレス)、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/bedding/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-bedding-2026Q4&utm_content=end",
+   "landing_label": "寝具(布団・枕・マットレス)の価格推移・買い時の一覧を見る",
+   "landing_items": 95,
+   "brief": "blog-kit/brief/timing-wait-bedding-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-monitor-2026Q4",
+   "type": "timing",
+   "priority": 1.408,
+   "title_hint": "モニター・ディスプレイ、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/monitor/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-monitor-2026Q4&utm_content=end",
+   "landing_label": "モニター・ディスプレイの価格推移・買い時の一覧を見る",
+   "landing_items": 92,
+   "brief": "blog-kit/brief/timing-wait-monitor-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-fridge-2026Q4",
+   "type": "timing",
+   "priority": 1.421,
+   "title_hint": "冷蔵庫・冷凍庫、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/fridge/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-fridge-2026Q4&utm_content=end",
+   "landing_label": "冷蔵庫・冷凍庫の価格推移・買い時の一覧を見る",
+   "landing_items": 79,
+   "brief": "blog-kit/brief/timing-wait-fridge-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-vacuum-2026Q4",
+   "type": "timing",
+   "priority": 1.432,
+   "title_hint": "掃除機、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/vacuum/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-vacuum-2026Q4&utm_content=end",
+   "landing_label": "掃除機の価格推移・買い時の一覧を見る",
+   "landing_items": 68,
+   "brief": "blog-kit/brief/timing-wait-vacuum-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-cookware-2026Q4",
+   "type": "timing",
+   "priority": 1.44,
+   "title_hint": "フライパン・鍋、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/cookware/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-cookware-2026Q4&utm_content=end",
+   "landing_label": "フライパン・鍋の価格推移・買い時の一覧を見る",
+   "landing_items": 60,
+   "brief": "blog-kit/brief/timing-wait-cookware-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-air-purifier-2026Q4",
+   "type": "timing",
+   "priority": 1.441,
+   "title_hint": "空気清浄機、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/air-purifier/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-air-purifier-2026Q4&utm_content=end",
+   "landing_label": "空気清浄機の価格推移・買い時の一覧を見る",
+   "landing_items": 59,
+   "brief": "blog-kit/brief/timing-wait-air-purifier-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-smartphone-2026Q4",
+   "type": "timing",
+   "priority": 1.441,
+   "title_hint": "iPhone・スマートフォン、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/smartphone/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-smartphone-2026Q4&utm_content=end",
+   "landing_label": "iPhone・スマートフォンの価格推移・買い時の一覧を見る",
+   "landing_items": 59,
+   "brief": "blog-kit/brief/timing-wait-smartphone-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-tablet-2026Q4",
+   "type": "timing",
+   "priority": 1.443,
+   "title_hint": "iPad・タブレット、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/tablet/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-tablet-2026Q4&utm_content=end",
+   "landing_label": "iPad・タブレットの価格推移・買い時の一覧を見る",
+   "landing_items": 57,
+   "brief": "blog-kit/brief/timing-wait-tablet-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-health-2026Q4",
+   "type": "timing",
+   "priority": 1.459,
+   "title_hint": "血圧計・体重計、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/health/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-health-2026Q4&utm_content=end",
+   "landing_label": "血圧計・体重計の価格推移・買い時の一覧を見る",
+   "landing_items": 41,
+   "brief": "blog-kit/brief/timing-wait-health-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-laptop-2026Q4",
+   "type": "timing",
+   "priority": 1.464,
+   "title_hint": "ノートパソコン、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/laptop/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-laptop-2026Q4&utm_content=end",
+   "landing_label": "ノートパソコンの価格推移・買い時の一覧を見る",
+   "landing_items": 36,
+   "brief": "blog-kit/brief/timing-wait-laptop-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-fan-2026Q4",
+   "type": "timing",
+   "priority": 1.4649999999999999,
+   "title_hint": "扇風機・サーキュレーター、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/fan/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-fan-2026Q4&utm_content=end",
+   "landing_label": "扇風機・サーキュレーターの価格推移・買い時の一覧を見る",
+   "landing_items": 35,
+   "brief": "blog-kit/brief/timing-wait-fan-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-chair-2026Q4",
+   "type": "timing",
+   "priority": 1.466,
+   "title_hint": "チェア・椅子、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/chair/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-chair-2026Q4&utm_content=end",
+   "landing_label": "チェア・椅子の価格推移・買い時の一覧を見る",
+   "landing_items": 34,
+   "brief": "blog-kit/brief/timing-wait-chair-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-golf-2026Q4",
+   "type": "timing",
+   "priority": 1.4689999999999999,
+   "title_hint": "ゴルフ用品、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/golf/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-golf-2026Q4&utm_content=end",
+   "landing_label": "ゴルフ用品の価格推移・買い時の一覧を見る",
+   "landing_items": 31,
+   "brief": "blog-kit/brief/timing-wait-golf-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-dashcam-2026Q4",
+   "type": "timing",
+   "priority": 1.47,
+   "title_hint": "ドライブレコーダー、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/dashcam/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-dashcam-2026Q4&utm_content=end",
+   "landing_label": "ドライブレコーダーの価格推移・買い時の一覧を見る",
+   "landing_items": 30,
+   "brief": "blog-kit/brief/timing-wait-dashcam-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-game-console-2026Q4",
+   "type": "timing",
+   "priority": 1.471,
+   "title_hint": "ゲーム機、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/game-console/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-game-console-2026Q4&utm_content=end",
+   "landing_label": "ゲーム機の価格推移・買い時の一覧を見る",
+   "landing_items": 29,
+   "brief": "blog-kit/brief/timing-wait-game-console-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-epilator-2026Q4",
+   "type": "timing",
+   "priority": 1.4729999999999999,
+   "title_hint": "脱毛器、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/epilator/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-epilator-2026Q4&utm_content=end",
+   "landing_label": "脱毛器の価格推移・買い時の一覧を見る",
+   "landing_items": 27,
+   "brief": "blog-kit/brief/timing-wait-epilator-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-projector-2026Q4",
+   "type": "timing",
+   "priority": 1.474,
+   "title_hint": "プロジェクター、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/projector/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-projector-2026Q4&utm_content=end",
+   "landing_label": "プロジェクターの価格推移・買い時の一覧を見る",
+   "landing_items": 26,
+   "brief": "blog-kit/brief/timing-wait-projector-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-aircon-2026Q4",
+   "type": "timing",
+   "priority": 1.475,
+   "title_hint": "エアコン、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/aircon/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-aircon-2026Q4&utm_content=end",
+   "landing_label": "エアコンの価格推移・買い時の一覧を見る",
+   "landing_items": 25,
+   "brief": "blog-kit/brief/timing-wait-aircon-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-detergent-2026Q4",
+   "type": "timing",
+   "priority": 1.476,
+   "title_hint": "洗剤、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/detergent/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-detergent-2026Q4&utm_content=end",
+   "landing_label": "洗剤の価格推移・買い時の一覧を見る",
+   "landing_items": 24,
+   "brief": "blog-kit/brief/timing-wait-detergent-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-hair-2026Q4",
+   "type": "timing",
+   "priority": 1.478,
+   "title_hint": "ドライヤー・ヘアアイロン、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/hair/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-hair-2026Q4&utm_content=end",
+   "landing_label": "ドライヤー・ヘアアイロンの価格推移・買い時の一覧を見る",
+   "landing_items": 22,
+   "brief": "blog-kit/brief/timing-wait-hair-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-impact-driver-2026Q4",
+   "type": "timing",
+   "priority": 1.48,
+   "title_hint": "インパクトドライバー、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/impact-driver/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-impact-driver-2026Q4&utm_content=end",
+   "landing_label": "インパクトドライバーの価格推移・買い時の一覧を見る",
+   "landing_items": 20,
+   "brief": "blog-kit/brief/timing-wait-impact-driver-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-child-seat-2026Q4",
+   "type": "timing",
+   "priority": 1.482,
+   "title_hint": "チャイルドシート、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/child-seat/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-child-seat-2026Q4&utm_content=end",
+   "landing_label": "チャイルドシートの価格推移・買い時の一覧を見る",
+   "landing_items": 18,
+   "brief": "blog-kit/brief/timing-wait-child-seat-2026Q4.json"
+  },
+  {
+   "id": "timing-wait-power-station-2026Q4",
+   "type": "timing",
+   "priority": 1.486,
+   "title_hint": "ポータブル電源、いま買うと損するかも。高値圏の商品と、待つ目安(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/power-station/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-wait-power-station-2026Q4&utm_content=end",
+   "landing_label": "ポータブル電源の価格推移・買い時の一覧を見る",
+   "landing_items": 14,
+   "brief": "blog-kit/brief/timing-wait-power-station-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-storage-2026Q4",
+   "type": "timing",
+   "priority": 1.846,
+   "title_hint": "「HIKSEMI SSD 2TB」が89,980円→44,980円。SSD・HDD・NASは、買う日で45,000円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/storage/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-storage-2026Q4&utm_content=end",
+   "landing_label": "SSD・HDD・NASの価格推移・買い時の一覧を見る",
+   "landing_items": 154,
+   "brief": "blog-kit/brief/timing-cat-storage-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-router-2026Q4",
+   "type": "timing",
+   "priority": 1.891,
+   "title_hint": "Wi-Fiルーターで、28,300円損しない買い方。「TP-Link Wi-Fi 6E」は48,800円の日も20,500円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/router/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-router-2026Q4&utm_content=end",
+   "landing_label": "Wi-Fiルーターの価格推移・買い時の一覧を見る",
+   "landing_items": 109,
+   "brief": "blog-kit/brief/timing-cat-router-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-camera-2026Q4",
+   "type": "timing",
+   "priority": 1.901,
+   "title_hint": "「ソニー VLOGCAM」が242,880円→141,999円。カメラ・レンズは、買う日で100,881円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/camera/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-camera-2026Q4&utm_content=end",
+   "landing_label": "カメラ・レンズの価格推移・買い時の一覧を見る",
+   "landing_items": 99,
+   "brief": "blog-kit/brief/timing-cat-camera-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-cooker-2026Q4",
+   "type": "timing",
+   "priority": 1.9020000000000001,
+   "title_hint": "「ノンフライヤー 4.5L/6.3…」が13,980円→5,980円。調理家電は、買う日で8,000円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/cooker/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-cooker-2026Q4&utm_content=end",
+   "landing_label": "調理家電の価格推移・買い時の一覧を見る",
+   "landing_items": 98,
+   "brief": "blog-kit/brief/timing-cat-cooker-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-washer-2026Q4",
+   "type": "timing",
+   "priority": 1.905,
+   "title_hint": "洗濯機・乾燥機で、4,590円損しない買い方。「食洗機 洗剤 タブレット」は8,420円の日も3,830円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/washer/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-washer-2026Q4&utm_content=end",
+   "landing_label": "洗濯機・乾燥機の価格推移・買い時の一覧を見る",
+   "landing_items": 95,
+   "brief": "blog-kit/brief/timing-cat-washer-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-bedding-2026Q4",
+   "type": "timing",
+   "priority": 1.905,
+   "title_hint": "「枕 肩こり 首こり まくら」、高い日は9,880円、安い日は4,139円。差は5,741円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/bedding/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-bedding-2026Q4&utm_content=end",
+   "landing_label": "寝具(布団・枕・マットレス)の価格推移・買い時の一覧を見る",
+   "landing_items": 95,
+   "brief": "blog-kit/brief/timing-cat-bedding-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-monitor-2026Q4",
+   "type": "timing",
+   "priority": 1.908,
+   "title_hint": "「ASUS 有機EL」、高い日は264,420円、安い日は143,460円。差は120,960円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/monitor/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-monitor-2026Q4&utm_content=end",
+   "landing_label": "モニター・ディスプレイの価格推移・買い時の一覧を見る",
+   "landing_items": 92,
+   "brief": "blog-kit/brief/timing-cat-monitor-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-fridge-2026Q4",
+   "type": "timing",
+   "priority": 1.921,
+   "title_hint": "冷蔵庫・冷凍庫の最安圏は長続きしない。最安値をつけた38商品のうち、16商品は1週間で値段が戻っていた(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/fridge/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-fridge-2026Q4&utm_content=end",
+   "landing_label": "冷蔵庫・冷凍庫の価格推移・買い時の一覧を見る",
+   "landing_items": 79,
+   "brief": "blog-kit/brief/timing-cat-fridge-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-vacuum-2026Q4",
+   "type": "timing",
+   "priority": 1.932,
+   "title_hint": "「公式 Roomba Plus」が169,800円→69,800円。掃除機は、買う日で100,000円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/vacuum/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-vacuum-2026Q4&utm_content=end",
+   "landing_label": "掃除機の価格推移・買い時の一覧を見る",
+   "landing_items": 68,
+   "brief": "blog-kit/brief/timing-cat-vacuum-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-tv-2026Q4",
+   "type": "timing",
+   "priority": 1.936,
+   "title_hint": "テレビの最安圏は長続きしない。最安値をつけた27商品のうち、11商品は1週間で値段が戻っていた(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/tv/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-tv-2026Q4&utm_content=end",
+   "landing_label": "テレビの価格推移・買い時の一覧を見る",
+   "landing_items": 64,
+   "brief": "blog-kit/brief/timing-cat-tv-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-cookware-2026Q4",
+   "type": "timing",
+   "priority": 1.94,
+   "title_hint": "「ご泡火炊き 圧力IH」、高い日は76,780円、安い日は37,800円。差は38,980円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/cookware/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-cookware-2026Q4&utm_content=end",
+   "landing_label": "フライパン・鍋の価格推移・買い時の一覧を見る",
+   "landing_items": 60,
+   "brief": "blog-kit/brief/timing-cat-cookware-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-air-purifier-2026Q4",
+   "type": "timing",
+   "priority": 1.941,
+   "title_hint": "空気清浄機の最安圏は長続きしない。最安値をつけた45商品のうち、21商品は1週間で値段が戻っていた(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/air-purifier/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-air-purifier-2026Q4&utm_content=end",
+   "landing_label": "空気清浄機の価格推移・買い時の一覧を見る",
+   "landing_items": 59,
+   "brief": "blog-kit/brief/timing-cat-air-purifier-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-smartphone-2026Q4",
+   "type": "timing",
+   "priority": 1.941,
+   "title_hint": "iPhone・スマートフォンの最安圏は長続きしない。最安値をつけた43商品のうち、26商品は1週間で値段が戻っていた(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/smartphone/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-smartphone-2026Q4&utm_content=end",
+   "landing_label": "iPhone・スマートフォンの価格推移・買い時の一覧を見る",
+   "landing_items": 59,
+   "brief": "blog-kit/brief/timing-cat-smartphone-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-tablet-2026Q4",
+   "type": "timing",
+   "priority": 1.943,
+   "title_hint": "iPad・タブレットの最安圏は長続きしない。最安値をつけた45商品のうち、20商品は1週間で値段が戻っていた(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/tablet/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-tablet-2026Q4&utm_content=end",
+   "landing_label": "iPad・タブレットの価格推移・買い時の一覧を見る",
+   "landing_items": 57,
+   "brief": "blog-kit/brief/timing-cat-tablet-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-shoes-2026Q4",
+   "type": "timing",
+   "priority": 1.943,
+   "title_hint": "シューズ・スニーカーで、7,480円損しない買い方。「ナイキ エア マックス AP」は14,960円の日も7,480円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/shoes/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-shoes-2026Q4&utm_content=end",
+   "landing_label": "シューズ・スニーカーの価格推移・買い時の一覧を見る",
+   "landing_items": 57,
+   "brief": "blog-kit/brief/timing-cat-shoes-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-headphone-2026Q4",
+   "type": "timing",
+   "priority": 1.9529999999999998,
+   "title_hint": "ヘッドホン・ヘッドセットの最安圏は長続きしない。最安値をつけた23商品のうち、11商品は1週間で値段が戻っていた(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/headphone/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-headphone-2026Q4&utm_content=end",
+   "landing_label": "ヘッドホン・ヘッドセットの価格推移・買い時の一覧を見る",
+   "landing_items": 47,
+   "brief": "blog-kit/brief/timing-cat-headphone-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-watch-2026Q4",
+   "type": "timing",
+   "priority": 1.956,
+   "title_hint": "「セイコーセレクション」が62,700円→29,700円。腕時計・スマートウォッチは、買う日で33,000円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/watch/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-watch-2026Q4&utm_content=end",
+   "landing_label": "腕時計・スマートウォッチの価格推移・買い時の一覧を見る",
+   "landing_items": 44,
+   "brief": "blog-kit/brief/timing-cat-watch-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-health-2026Q4",
+   "type": "timing",
+   "priority": 1.959,
+   "title_hint": "血圧計・体重計で、4,912円損しない買い方。「タニタ 体組成計 50g単位」は14,880円の日も9,968円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/health/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-health-2026Q4&utm_content=end",
+   "landing_label": "血圧計・体重計の価格推移・買い時の一覧を見る",
+   "landing_items": 41,
+   "brief": "blog-kit/brief/timing-cat-health-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-earphone-2026Q4",
+   "type": "timing",
+   "priority": 1.963,
+   "title_hint": "イヤホン・AirPodsの最安圏は長続きしない。最安値をつけた22商品のうち、11商品は1週間で値段が戻っていた(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/earphone/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-earphone-2026Q4&utm_content=end",
+   "landing_label": "イヤホン・AirPodsの価格推移・買い時の一覧を見る",
+   "landing_items": 37,
+   "brief": "blog-kit/brief/timing-cat-earphone-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-laptop-2026Q4",
+   "type": "timing",
+   "priority": 1.964,
+   "title_hint": "「Crucial 64GB」、高い日は341,400円、安い日は156,375円。差は185,025円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/laptop/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-laptop-2026Q4&utm_content=end",
+   "landing_label": "ノートパソコンの価格推移・買い時の一覧を見る",
+   "landing_items": 36,
+   "brief": "blog-kit/brief/timing-cat-laptop-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-fan-2026Q4",
+   "type": "timing",
+   "priority": 1.9649999999999999,
+   "title_hint": "扇風機・サーキュレーターで、8,280円損しない買い方。「選べる物干しセット 除湿機」は25,080円の日も16,800円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/fan/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-fan-2026Q4&utm_content=end",
+   "landing_label": "扇風機・サーキュレーターの価格推移・買い時の一覧を見る",
+   "landing_items": 35,
+   "brief": "blog-kit/brief/timing-cat-fan-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-pressure-washer-2026Q4",
+   "type": "timing",
+   "priority": 1.966,
+   "title_hint": "高圧洗浄機で、3,846円損しない買い方。「ケルヒャージャパン OC 5」は16,646円の日も12,800円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/pressure-washer/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-pressure-washer-2026Q4&utm_content=end",
+   "landing_label": "高圧洗浄機の価格推移・買い時の一覧を見る",
+   "landing_items": 34,
+   "brief": "blog-kit/brief/timing-cat-pressure-washer-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-chair-2026Q4",
+   "type": "timing",
+   "priority": 1.966,
+   "title_hint": "チェア・椅子で、20,900円損しない買い方。「超雲シリーズ ゲーミングチェア」は38,880円の日も17,980円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/chair/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-chair-2026Q4&utm_content=end",
+   "landing_label": "チェア・椅子の価格推移・買い時の一覧を見る",
+   "landing_items": 34,
+   "brief": "blog-kit/brief/timing-cat-chair-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-golf-2026Q4",
+   "type": "timing",
+   "priority": 1.9689999999999999,
+   "title_hint": "「キャロウェイ QUANTUM」が110,000円→53,909円。ゴルフ用品は、買う日で56,091円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/golf/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-golf-2026Q4&utm_content=end",
+   "landing_label": "ゴルフ用品の価格推移・買い時の一覧を見る",
+   "landing_items": 31,
+   "brief": "blog-kit/brief/timing-cat-golf-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-dashcam-2026Q4",
+   "type": "timing",
+   "priority": 1.97,
+   "title_hint": "「バイク ドライブレコーダー」が39,800円→25,800円。ドライブレコーダーは、買う日で14,000円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/dashcam/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-dashcam-2026Q4&utm_content=end",
+   "landing_label": "ドライブレコーダーの価格推移・買い時の一覧を見る",
+   "landing_items": 30,
+   "brief": "blog-kit/brief/timing-cat-dashcam-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-game-console-2026Q4",
+   "type": "timing",
+   "priority": 1.971,
+   "title_hint": "ゲーム機の最安圏は長続きしない。最安値をつけた17商品のうち、12商品は1週間で値段が戻っていた(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/game-console/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-game-console-2026Q4&utm_content=end",
+   "landing_label": "ゲーム機の価格推移・買い時の一覧を見る",
+   "landing_items": 29,
+   "brief": "blog-kit/brief/timing-cat-game-console-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-epilator-2026Q4",
+   "type": "timing",
+   "priority": 1.9729999999999999,
+   "title_hint": "脱毛器で、51,500円損しない買い方。「脱毛器・光美容器で人気のヤーマン」は91,300円の日も39,800円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/epilator/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-epilator-2026Q4&utm_content=end",
+   "landing_label": "脱毛器の価格推移・買い時の一覧を見る",
+   "landing_items": 27,
+   "brief": "blog-kit/brief/timing-cat-epilator-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-speaker-2026Q4",
+   "type": "timing",
+   "priority": 1.9729999999999999,
+   "title_hint": "「フィリップス サウンドバー」が39,800円→16,900円。スピーカー・サウンドバーは、買う日で22,900円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/speaker/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-speaker-2026Q4&utm_content=end",
+   "landing_label": "スピーカー・サウンドバーの価格推移・買い時の一覧を見る",
+   "landing_items": 27,
+   "brief": "blog-kit/brief/timing-cat-speaker-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-projector-2026Q4",
+   "type": "timing",
+   "priority": 1.974,
+   "title_hint": "「Anker Nebula」、高い日は89,990円、安い日は49,990円。差は40,000円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/projector/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-projector-2026Q4&utm_content=end",
+   "landing_label": "プロジェクターの価格推移・買い時の一覧を見る",
+   "landing_items": 26,
+   "brief": "blog-kit/brief/timing-cat-projector-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-aircon-2026Q4",
+   "type": "timing",
+   "priority": 1.975,
+   "title_hint": "「スポットエアコン」、高い日は88,600円、安い日は39,800円。差は48,800円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/aircon/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-aircon-2026Q4&utm_content=end",
+   "landing_label": "エアコンの価格推移・買い時の一覧を見る",
+   "landing_items": 25,
+   "brief": "blog-kit/brief/timing-cat-aircon-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-pokemon-2026Q4",
+   "type": "timing",
+   "priority": 1.975,
+   "title_hint": "「ポケモンカードゲーム」が22,680円→9,260円。ポケモンカードは、買う日で13,420円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/pokemon/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-pokemon-2026Q4&utm_content=end",
+   "landing_label": "ポケモンカードの価格推移・買い時の一覧を見る",
+   "landing_items": 25,
+   "brief": "blog-kit/brief/timing-cat-pokemon-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-detergent-2026Q4",
+   "type": "timing",
+   "priority": 1.976,
+   "title_hint": "「食洗機 洗剤 タブレット」、高い日は8,420円、安い日は3,830円。差は4,590円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/detergent/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-detergent-2026Q4&utm_content=end",
+   "landing_label": "洗剤の価格推移・買い時の一覧を見る",
+   "landing_items": 24,
+   "brief": "blog-kit/brief/timing-cat-detergent-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-humidifier-2026Q4",
+   "type": "timing",
+   "priority": 1.976,
+   "title_hint": "「加湿器 4L シャープ」が29,800円→18,980円。加湿器は、買う日で10,820円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/humidifier/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-humidifier-2026Q4&utm_content=end",
+   "landing_label": "加湿器の価格推移・買い時の一覧を見る",
+   "landing_items": 24,
+   "brief": "blog-kit/brief/timing-cat-humidifier-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-hair-2026Q4",
+   "type": "timing",
+   "priority": 1.978,
+   "title_hint": "「ダイソン Dyson」、高い日は59,000円、安い日は25,900円。差は33,100円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/hair/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-hair-2026Q4&utm_content=end",
+   "landing_label": "ドライヤー・ヘアアイロンの価格推移・買い時の一覧を見る",
+   "landing_items": 22,
+   "brief": "blog-kit/brief/timing-cat-hair-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-kettle-2026Q4",
+   "type": "timing",
+   "priority": 1.98,
+   "title_hint": "電気ケトルで、3,201円損しない買い方。「象印マホービン ZOJIRUSH…」は13,200円の日も9,999円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/kettle/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-kettle-2026Q4&utm_content=end",
+   "landing_label": "電気ケトルの価格推移・買い時の一覧を見る",
+   "landing_items": 20,
+   "brief": "blog-kit/brief/timing-cat-kettle-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-impact-driver-2026Q4",
+   "type": "timing",
+   "priority": 1.98,
+   "title_hint": "「マキタ TD173 本体のみ」が40,980円→17,800円。インパクトドライバーは、買う日で23,180円変わる(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/impact-driver/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-impact-driver-2026Q4&utm_content=end",
+   "landing_label": "インパクトドライバーの価格推移・買い時の一覧を見る",
+   "landing_items": 20,
+   "brief": "blog-kit/brief/timing-cat-impact-driver-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-child-seat-2026Q4",
+   "type": "timing",
+   "priority": 1.982,
+   "title_hint": "「アップリカ フラディア プラス」、高い日は57,200円、安い日は40,899円。差は16,301円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/child-seat/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-child-seat-2026Q4&utm_content=end",
+   "landing_label": "チャイルドシートの価格推移・買い時の一覧を見る",
+   "landing_items": 18,
+   "brief": "blog-kit/brief/timing-cat-child-seat-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-power-station-2026Q4",
+   "type": "timing",
+   "priority": 1.986,
+   "title_hint": "ポータブル電源で、39,600円損しない買い方。「ポータブル電源 HANT」は79,200円の日も39,600円の日もあった(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/power-station/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-power-station-2026Q4&utm_content=end",
+   "landing_label": "ポータブル電源の価格推移・買い時の一覧を見る",
+   "landing_items": 14,
+   "brief": "blog-kit/brief/timing-cat-power-station-2026Q4.json"
+  },
+  {
+   "id": "timing-cat-beer-2026Q4",
+   "type": "timing",
+   "priority": 1.987,
+   "title_hint": "「赤ちゃん ベビーサークル」、高い日は13,800円、安い日は12,006円。差は1,794円。いま買う?待つ?(2026年12月)",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/beer/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-cat-beer-2026Q4&utm_content=end",
+   "landing_label": "ビール・ウイスキーの価格推移・買い時の一覧を見る",
+   "landing_items": 13,
+   "brief": "blog-kit/brief/timing-cat-beer-2026Q4.json"
+  },
+  {
+   "id": "timing-single-magichut-10000431",
+   "type": "timing",
+   "priority": 2.0,
+   "title_hint": "【2026年12月】スーパー 限定2000円OFF スーツケース フロントオープは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/fashion/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-magichut-10000431&utm_content=end-list",
+   "landing_label": "時計・ファッションの3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-magichut-10000431.json"
+  },
+  {
+   "id": "timing-single-tales-store-10040441",
+   "type": "timing",
+   "priority": 2.01,
+   "title_hint": "【2026年12月】CORSAIR Corsair DDR5-5600MHz デは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/pc/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-tales-store-10040441&utm_content=end-list",
+   "landing_label": "パソコン・周辺機器の価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-tales-store-10040441.json"
+  },
+  {
+   "id": "timing-single-minimalife-10000010",
+   "type": "timing",
+   "priority": 2.02,
+   "title_hint": "【2026年12月】コイズミ 電気圧力鍋 KSC3503H KSC-3503/Hは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/cookware/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-minimalife-10000010&utm_content=end-list",
+   "landing_label": "フライパン・鍋の3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-minimalife-10000010.json"
+  },
+  {
+   "id": "timing-single-hanamaruryohin-10114186",
+   "type": "timing",
+   "priority": 2.03,
+   "title_hint": "【2026年12月】SAMKYO 食洗機 洗剤 タブレット 食器洗い乾燥機 洗剤は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/washer/under-5000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-hanamaruryohin-10114186&utm_content=end-list",
+   "landing_label": "洗濯機・乾燥機の5,000円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-hanamaruryohin-10114186.json"
+  },
+  {
+   "id": "timing-single-wonder-depo-10770793",
+   "type": "timing",
+   "priority": 2.04,
+   "title_hint": "【2026年12月】ASUS 有機EL ゲーミングモニター ROG Swift は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/monitor/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-wonder-depo-10770793&utm_content=end-list",
+   "landing_label": "モニター・ディスプレイの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-wonder-depo-10770793.json"
+  },
+  {
+   "id": "timing-single-hanamaruryohin-10114183",
+   "type": "timing",
+   "priority": 2.05,
+   "title_hint": "【2026年12月】食洗機 洗剤 タブレット 食洗機用洗剤 食器洗い乾燥機 洗剤は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/washer/under-5000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-hanamaruryohin-10114183&utm_content=end-list",
+   "landing_label": "洗濯機・乾燥機の5,000円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-hanamaruryohin-10114183.json"
+  },
+  {
+   "id": "timing-single-dangbei-10000035",
+   "type": "timing",
+   "priority": 2.06,
+   "title_hint": "【2026年12月】プロジェクター 家庭用 Dangbei DBOX02 GTVは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/projector/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-dangbei-10000035&utm_content=end-list",
+   "landing_label": "プロジェクターの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-dangbei-10000035.json"
+  },
+  {
+   "id": "timing-single-ugreen-gear-10000542",
+   "type": "timing",
+   "priority": 2.07,
+   "title_hint": "【2026年12月】【UGREEN × 山崎賢人】UGREEN PD3.1 モバは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/pc/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-ugreen-gear-10000542&utm_content=end-list",
+   "landing_label": "パソコン・周辺機器の1万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-ugreen-gear-10000542.json"
+  },
+  {
+   "id": "timing-single-wtw-cctv-camera-10001114",
+   "type": "timing",
+   "priority": 2.08,
+   "title_hint": "【2026年12月】WTW 塚本無線 ペットカメラ 100度広角カメラ付自動給餌は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/audio/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-wtw-cctv-camera-10001114&utm_content=end-list",
+   "landing_label": "オーディオ・カメラの3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-wtw-cctv-camera-10001114.json"
+  },
+  {
+   "id": "timing-single-irisplaza-r-10140541",
+   "type": "timing",
+   "priority": 2.09,
+   "title_hint": "【2026年12月】布団乾燥機 アイリスオーヤマ ダニ対策 ツインノズル 小型 は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/washer/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-irisplaza-r-10140541&utm_content=end-list",
+   "landing_label": "洗濯機・乾燥機の1万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-irisplaza-r-10140541.json"
+  },
+  {
+   "id": "timing-single-esupply-10089402",
+   "type": "timing",
+   "priority": 2.1,
+   "title_hint": "【2026年12月】SSD Transcend 2TB 2.5インチ SATAIは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/storage/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-esupply-10089402&utm_content=end-list",
+   "landing_label": "SSD・HDD・NASの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-esupply-10089402.json"
+  },
+  {
+   "id": "timing-single-lovleopstore-10000022",
+   "type": "timing",
+   "priority": 2.11,
+   "title_hint": "【2026年12月】aferiy ソーラーパネル af-s200 ソーラーパネルは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/pc/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-lovleopstore-10000022&utm_content=end-list",
+   "landing_label": "パソコン・周辺機器の3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-lovleopstore-10000022.json"
+  },
+  {
+   "id": "timing-single-sanwadirect-10096835",
+   "type": "timing",
+   "priority": 2.12,
+   "title_hint": "【2026年12月】SSD 2TB 内蔵 2.5インチ SATAIII TS2Tは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/storage/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-sanwadirect-10096835&utm_content=end-list",
+   "landing_label": "SSD・HDD・NASの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-sanwadirect-10096835.json"
+  },
+  {
+   "id": "timing-single-souyi-japan-10000997",
+   "type": "timing",
+   "priority": 2.13,
+   "title_hint": "【2026年12月】食洗機 食洗器 食器洗い乾燥機 SY-118-UV | 食器は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/washer/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-souyi-japan-10000997&utm_content=end-list",
+   "landing_label": "洗濯機・乾燥機の3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-souyi-japan-10000997.json"
+  },
+  {
+   "id": "timing-single-jupino3965-10000248",
+   "type": "timing",
+   "priority": 2.14,
+   "title_hint": "【2026年12月】菅 楓華プロ推奨 新型 有機EL OLED LCD 0.02は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/golf/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-jupino3965-10000248&utm_content=end-list",
+   "landing_label": "ゴルフ用品の3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-jupino3965-10000248.json"
+  },
+  {
+   "id": "timing-single-esupply-10098991",
+   "type": "timing",
+   "priority": 2.15,
+   "title_hint": "【2026年12月】Transcend ESD380C ポータブルSSD 4TBは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/storage/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-esupply-10098991&utm_content=end-list",
+   "landing_label": "SSD・HDD・NASの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-esupply-10098991.json"
+  },
+  {
+   "id": "timing-single-gimmick-10734659",
+   "type": "timing",
+   "priority": 2.16,
+   "title_hint": "【2026年12月】BUFFALO バッファロー 外付けHDD 2TB/4TB/は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/storage/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-gimmick-10734659&utm_content=end-list",
+   "landing_label": "SSD・HDD・NASの3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-gimmick-10734659.json"
+  },
+  {
+   "id": "timing-single-heimvision-10000370",
+   "type": "timing",
+   "priority": 2.17,
+   "title_hint": "【2026年12月】ホームプロジェクター 家庭用 天井投影 1080P フルHDは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/projector/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-heimvision-10000370&utm_content=end-list",
+   "landing_label": "プロジェクターの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-heimvision-10000370.json"
+  },
+  {
+   "id": "timing-single-esupply-10101693",
+   "type": "timing",
+   "priority": 2.18,
+   "title_hint": "【2026年12月】外付けSSD 2TB ポータブルSSD Transcend は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/storage/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-esupply-10101693&utm_content=end-list",
+   "landing_label": "SSD・HDD・NASの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-esupply-10101693.json"
+  },
+  {
+   "id": "timing-single-uuwa-10000037",
+   "type": "timing",
+   "priority": 2.19,
+   "title_hint": "【2026年12月】肩こり首こり 枕 肩こり 首こり ストレートネック 枕 低めは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/bedding/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-uuwa-10000037&utm_content=end-list",
+   "landing_label": "寝具(布団・枕・マットレス)の1万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-uuwa-10000037.json"
+  },
+  {
+   "id": "timing-single-marketjapan-10001688",
+   "type": "timing",
+   "priority": 2.2,
+   "title_hint": "【2026年12月】可変式ダンベル 24kg 40kg 2個セット 片手 両手 は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/sports/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-marketjapan-10001688&utm_content=end-list",
+   "landing_label": "スポーツ・アウトドアの3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-marketjapan-10001688.json"
+  },
+  {
+   "id": "timing-single-yum-yum-10000719",
+   "type": "timing",
+   "priority": 2.21,
+   "title_hint": "【2026年12月】ポケモンカードゲーム スカーレット&バイオレット 拡張パックは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/pokemon/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-yum-yum-10000719&utm_content=end-list",
+   "landing_label": "ポケモンカードの3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-yum-yum-10000719.json"
+  },
+  {
+   "id": "timing-single-himaraya-10482875",
+   "type": "timing",
+   "priority": 2.22,
+   "title_hint": "【2026年12月】ニューバランス スニーカー メンズ レディース ML565 は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/shoes/under-10000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-himaraya-10482875&utm_content=end-list",
+   "landing_label": "シューズ・スニーカーの1万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-himaraya-10482875.json"
+  },
+  {
+   "id": "timing-single-everydaydirect-10025010",
+   "type": "timing",
+   "priority": 2.23,
+   "title_hint": "【2026年12月】日本エイサー Acer Nitro ゲーミングモニター 27は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/monitor/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-everydaydirect-10025010&utm_content=end-list",
+   "landing_label": "モニター・ディスプレイの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-everydaydirect-10025010.json"
+  },
+  {
+   "id": "timing-single-cococo-corona-10000576",
+   "type": "timing",
+   "priority": 2.24,
+   "title_hint": "【2026年12月】コロナ オイルレスヒーター ノイルヒート ホワイトベージュ は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/season/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-cococo-corona-10000576&utm_content=end-list",
+   "landing_label": "空調・季節家電の価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-cococo-corona-10000576.json"
+  },
+  {
+   "id": "timing-single-fanxiang-official-10000001",
+   "type": "timing",
+   "priority": 2.25,
+   "title_hint": "【2026年12月】Fanxiang 外付けSSD【Western Digitaは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/storage/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-fanxiang-official-10000001&utm_content=end-list",
+   "landing_label": "SSD・HDD・NASの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-fanxiang-official-10000001.json"
+  },
+  {
+   "id": "timing-single-lstlife-10000010",
+   "type": "timing",
+   "priority": 2.26,
+   "title_hint": "【2026年12月】LSTLIFE 電動昇降デスク 昇降デスク パソコンデスク は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/pc/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-lstlife-10000010&utm_content=end-list",
+   "landing_label": "パソコン・周辺機器の3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-lstlife-10000010.json"
+  },
+  {
+   "id": "timing-single-tales-store-10051838",
+   "type": "timing",
+   "priority": 2.27,
+   "title_hint": "【2026年12月】CORSAIR DDR5-6000MHz デスクトップPC用は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/pc/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-tales-store-10051838&utm_content=end-list",
+   "landing_label": "パソコン・周辺機器の価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-tales-store-10051838.json"
+  },
+  {
+   "id": "timing-single-e-kurashi-10052705",
+   "type": "timing",
+   "priority": 2.2800000000000002,
+   "title_hint": "【2026年12月】テレビ 液晶テレビ 4Kテレビ スマートテレビ ネット動画対は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/tv/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-e-kurashi-10052705&utm_content=end-list",
+   "landing_label": "テレビの価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-e-kurashi-10052705.json"
+  },
+  {
+   "id": "timing-single-e-zoa-klaxon-10043272",
+   "type": "timing",
+   "priority": 2.29,
+   "title_hint": "【2026年12月】SilverStone Technology シルバーストーは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/pc/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-e-zoa-klaxon-10043272&utm_content=end-list",
+   "landing_label": "パソコン・周辺機器の3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-e-zoa-klaxon-10043272.json"
+  },
+  {
+   "id": "timing-single-luckybabygoods-10001480",
+   "type": "timing",
+   "priority": 2.3,
+   "title_hint": "【2026年12月】【小柄なママにフィットする抱っこ紐】 angelette アは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/daily/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-luckybabygoods-10001480&utm_content=end-list",
+   "landing_label": "日用品・ベビーの3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-luckybabygoods-10001480.json"
+  },
+  {
+   "id": "timing-single-enetroom-10192590",
+   "type": "timing",
+   "priority": 2.31,
+   "title_hint": "【2026年12月】ホームベーカリー 米粉 1斤 アイリスオーヤマ ミトン付き は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/cooker/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-enetroom-10192590&utm_content=end-list",
+   "landing_label": "調理家電の3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-enetroom-10192590.json"
+  },
+  {
+   "id": "timing-single-biccamera-13770696",
+   "type": "timing",
+   "priority": 2.32,
+   "title_hint": "【2026年12月】SONY｜ソニー 完全ワイヤレスイヤホン LinkBuds は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/earphone/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-biccamera-13770696&utm_content=end-list",
+   "landing_label": "イヤホン・AirPodsの3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-biccamera-13770696.json"
+  },
+  {
+   "id": "timing-single-store-ecovacs-japan-10000468",
+   "type": "timing",
+   "priority": 2.33,
+   "title_hint": "【2026年12月】ロボット掃除機 DEEBOT T50 OMNI エコバックスは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/vacuum/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-store-ecovacs-japan-10000468&utm_content=end-list",
+   "landing_label": "掃除機の価格推移・買い時の一覧を見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-store-ecovacs-japan-10000468.json"
+  },
+  {
+   "id": "timing-single-akindo-10190771",
+   "type": "timing",
+   "priority": 2.34,
+   "title_hint": "【2026年12月】アラジン 遠赤 グラファイトトースター 2枚焼き AET-Gは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/kitchen/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-akindo-10190771&utm_content=end-list",
+   "landing_label": "キッチン・生活家電の3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-akindo-10190771.json"
+  },
+  {
+   "id": "timing-single-yum-yum-10002096",
+   "type": "timing",
+   "priority": 2.35,
+   "title_hint": "【2026年12月】ポケモンカードゲーム ストームエメラルダ BOX MEGA は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/pokemon/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-yum-yum-10002096&utm_content=end-list",
+   "landing_label": "ポケモンカードの3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-yum-yum-10002096.json"
+  },
+  {
+   "id": "timing-single-enetanmin-10076037",
+   "type": "timing",
+   "priority": 2.36,
+   "title_hint": "【2026年12月】敷きパッド 冷感 夏用 ひんやり シングル セミダブル ダブは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/bedding/under-5000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-enetanmin-10076037&utm_content=end-list",
+   "landing_label": "寝具(布団・枕・マットレス)の5,000円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-enetanmin-10076037.json"
+  },
+  {
+   "id": "timing-single-busyman-10000581",
+   "type": "timing",
+   "priority": 2.37,
+   "title_hint": "【2026年12月】スーツケース 機内持ち込み 軽量 キャリーケース USBポーは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/pc/under-5000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-busyman-10000581&utm_content=end-list",
+   "landing_label": "パソコン・周辺機器の5,000円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-busyman-10000581.json"
+  },
+  {
+   "id": "timing-single-hauteproduit-10213041",
+   "type": "timing",
+   "priority": 2.38,
+   "title_hint": "【2026年12月】【中古】 東プレ REALFORCE SA R2 日本語11は買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/pc/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-hauteproduit-10213041&utm_content=end-list",
+   "landing_label": "パソコン・周辺機器の3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-hauteproduit-10213041.json"
+  },
+  {
+   "id": "timing-single-attobooks-hirakata-10000120",
+   "type": "timing",
+   "priority": 2.39,
+   "title_hint": "【2026年12月】ポケモンカード ポケカ 正規販売店 BOX オリパ ポケカBは買い時?価格推移を分析",
+   "landing_url": "https://viathespectrumroad-collab.github.io/furusato-ranking/kaidoki/type/pokemon/under-30000/?utm_source=hatena&utm_medium=blog&utm_campaign=timing-single-attobooks-hirakata-10000120&utm_content=end-list",
+   "landing_label": "ポケモンカードの3万円以下の商品を一覧で見る",
+   "landing_items": 8,
+   "brief": "blog-kit/brief/timing-single-attobooks-hirakata-10000120.json"
+  }
+ ],
+ "fixed_pages": [
+  {
+   "title": "このブログについて(広告・運営方針)",
+   "html": "<p style=\"background:#f3f4f6;color:#555;font-size:12px;padding:8px 12px;border-radius:6px;margin:0 0 16px\">※このブログとサイトには、アフィリエイト広告(PR)を含みます。詳しくは、このページの下の「広告・運営方針」をご覧ください。</p><div style=\"background:linear-gradient(135deg,#1e3a8a,#1d4ed8);color:#fff;border-radius:12px;padding:28px 22px;margin:0 0 24px\"><p style=\"margin:0 0 10px;font-size:22px;font-weight:700;line-height:1.5\">同じ商品でも、買う日で23,680円違うことがあります。</p><p style=\"margin:0;font-size:14px;line-height:1.8;opacity:.92\">楽天市場の値段を毎日記録して、「いま買って損しないか」を確かめるブログです。安いものを探す前に、安いかどうかを確かめる。</p></div><div style=\"border:1px solid #e5e7eb;border-radius:10px;padding:14px 16px;margin:0 0 24px;background:#fff\"><p style=\"margin:0 0 6px;font-size:13px;color:#6b7280\">実際の例(2026年12月12日時点の記録)</p><p style=\"margin:0 0 8px;font-weight:700;color:#111827\">マキタ 純正 TD173 本体＋ケースセット 各色</p><p style=\"margin:0 0 8px;font-size:15px;line-height:1.8\"><span style=\"color:#991b1b;font-weight:700\">高い日 41,980円</span>(2026年11月20日) → <span style=\"color:#166534;font-weight:700\">安い日 18,300円</span>(2026年10月19日)</p><p style=\"text-align:center;margin:12px 0\"><img src=\"https://viathespectrumroad-collab.github.io/furusato-ranking/blog-kit/chart/select-tools-3377-10000003.svg\" alt=\"マキタ 純正 TD173 本体＋ケースセット 各色の価格推移グラフ\" style=\"max-width:100%;height:auto;border-radius:8px\"></p><p style=\"margin:6px 0\"><span style=\"display:inline-block;background:#fee2e2;color:#991b1b;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px\">いまは待つほうが安全</span></p><p style=\"margin:6px 0;font-size:14px\">いまの19,030円は、いちばん安かった日(2026年10月19日)の18,300円より730円高い値段です(最高は41,980円、2026年11月20日)。</p><p style=\"margin:8px 0 0;font-size:14px\"><a href=\"https://viathespectrumroad-collab.github.io/furusato-ranking/item/select-tools-3377-10000003/?utm_source=hatena&amp;utm_medium=blog&amp;utm_campaign=about&amp;utm_content=example\" target=\"_blank\" rel=\"noopener\">この商品の今の値段と履歴を見る(モノ価格ログ)</a></p></div><h2>こんなときに役立ちます</h2><div style=\"display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 20px\"><div style=\"flex:1 1 200px;border:1px solid #e5e7eb;border-top:4px solid #dc2626;border-radius:8px;padding:14px 16px;background:#fff\"><p style=\"margin:0 0 6px;font-weight:700;font-size:16px;color:#111827\">高いときに買って後悔したくない</p><p style=\"margin:0;font-size:14px;line-height:1.7;color:#4b5563\">いまの値段が、過去より高いのか安いのかを、先に確かめられます。</p></div><div style=\"flex:1 1 200px;border:1px solid #e5e7eb;border-top:4px solid #d97706;border-radius:8px;padding:14px 16px;background:#fff\"><p style=\"margin:0 0 6px;font-weight:700;font-size:16px;color:#111827\">「半額」「セール」が本当か知りたい</p><p style=\"margin:0;font-size:14px;line-height:1.7;color:#4b5563\">値下がり前の値段が、どれくらい続いていたかを見て、判断できます。</p></div><div style=\"flex:1 1 200px;border:1px solid #e5e7eb;border-top:4px solid #16a34a;border-radius:8px;padding:14px 16px;background:#fff\"><p style=\"margin:0 0 6px;font-weight:700;font-size:16px;color:#111827\">結局どれを選べばいいか決めたい</p><p style=\"margin:0;font-size:14px;line-height:1.7;color:#4b5563\">予算別・用途別に、いま買ってよい商品と、待ったほうがよい商品を分けて紹介します。</p></div></div><h2>値段の見方</h2><p>記事の中の商品には、記録した値段の履歴から、次のどれかの表示をつけています。</p><div style=\"background:#f9fafb;border-radius:8px;padding:10px 16px;margin:12px 0 20px\"><p style=\"margin:8px 0\"><span style=\"display:inline-block;background:#dcfce7;color:#166534;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px\">いまが買い時(過去最安値に近い)</span><span style=\"margin-left:10px;font-size:13px;color:#6b7280\">過去の最安値に近いとき</span></p><p style=\"margin:8px 0\"><span style=\"display:inline-block;background:#dcfce7;color:#166534;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px\">安めの水準(買ってもよい)</span><span style=\"margin-left:10px;font-size:13px;color:#6b7280\">最安値の1割以内くらいのとき</span></p><p style=\"margin:8px 0\"><span style=\"display:inline-block;background:#fef9c3;color:#854d0e;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px\">急がないなら様子見</span><span style=\"margin-left:10px;font-size:13px;color:#6b7280\">安くも高くもないとき</span></p><p style=\"margin:8px 0\"><span style=\"display:inline-block;background:#f1f5f9;color:#334155;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px\">いつ買ってもほぼ同じ</span><span style=\"margin-left:10px;font-size:13px;color:#6b7280\">ほとんど値動きがない商品</span></p><p style=\"margin:8px 0\"><span style=\"display:inline-block;background:#fee2e2;color:#991b1b;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px\">いまは待つほうが安全</span><span style=\"margin-left:10px;font-size:13px;color:#6b7280\">高いとき。待つと下がる余地があるとき</span></p></div><h2>使い方は3ステップ</h2><div style=\"display:flex;gap:14px;align-items:flex-start;margin:0 0 14px\"><div style=\"flex:0 0 36px;height:36px;line-height:36px;border-radius:50%;background:#1d4ed8;color:#fff;text-align:center;font-weight:700\">1</div><div><p style=\"margin:0 0 2px;font-weight:700;color:#111827\">ブログで、選び方と買い時を知る</p><p style=\"margin:0;font-size:14px;line-height:1.7;color:#4b5563\">予算別・用途別の選び方と、「いま買うか、待つか」の考え方を読みます。</p></div></div><div style=\"display:flex;gap:14px;align-items:flex-start;margin:0 0 14px\"><div style=\"flex:0 0 36px;height:36px;line-height:36px;border-radius:50%;background:#1d4ed8;color:#fff;text-align:center;font-weight:700\">2</div><div><p style=\"margin:0 0 2px;font-weight:700;color:#111827\">サイトで、いまの値段と履歴を見る</p><p style=\"margin:0;font-size:14px;line-height:1.7;color:#4b5563\">気になる商品の値段の動きを、グラフと「最安だった日」で確かめます。</p></div></div><div style=\"display:flex;gap:14px;align-items:flex-start;margin:0 0 14px\"><div style=\"flex:0 0 36px;height:36px;line-height:36px;border-radius:50%;background:#1d4ed8;color:#fff;text-align:center;font-weight:700\">3</div><div><p style=\"margin:0 0 2px;font-weight:700;color:#111827\">販売ページで、最新の値段を確認して買う</p><p style=\"margin:0;font-size:14px;line-height:1.7;color:#4b5563\">クーポンや送料は商品ごとに違うので、購入前に、楽天市場の販売ページで確かめてください。</p></div></div><p style=\"margin:22px 0 6px\"><a href=\"https://viathespectrumroad-collab.github.io/furusato-ranking/\" target=\"_blank\" rel=\"noopener\" style=\"display:block;background:#1d4ed8;color:#fff;text-align:center;font-weight:700;font-size:16px;padding:14px 12px;border-radius:8px;text-decoration:none\">モノ価格ログ(サイト)で、いまの値段を見る ›</a></p><p style=\"margin:0 0 28px;color:#6b7280;font-size:12px;text-align:center\">商品ごとの値段の履歴と、楽天市場の販売ページへのリンクがあります(広告を含みます)。</p><h2 id=\"policy\">広告・運営方針</h2><div style=\"display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 20px\"><div style=\"flex:1 1 200px;border:1px solid #e5e7eb;border-top:4px solid #d97706;border-radius:8px;padding:14px 16px;background:#fff\"><p style=\"margin:0 0 6px;font-weight:700;font-size:16px;color:#111827\">広告を含みます</p><p style=\"margin:0;font-size:14px;line-height:1.7;color:#4b5563\">楽天アフィリエイトなどの広告があります。ただし、報酬の有無で判定や記事の内容は変えません。</p></div><div style=\"flex:1 1 200px;border:1px solid #e5e7eb;border-top:4px solid #1d4ed8;border-radius:8px;padding:14px 16px;background:#fff\"><p style=\"margin:0 0 6px;font-weight:700;font-size:16px;color:#111827\">値段は表示価格のみ</p><p style=\"margin:0;font-size:14px;line-height:1.7;color:#4b5563\">クーポン、ポイント、送料は含みません。購入前に、販売ページで確認してください。</p></div></div><h3>広告について</h3><p>このブログとサイトには、アフィリエイト広告(楽天アフィリエイトなど)を含みます。リンク経由で購入されると、運営者に報酬が入ることがあります。報酬の有無で、価格の判定や記事の内容を変えることはありません。</p><h3>価格データについて</h3><div style=\"border-left:5px solid #1d4ed8;background:#f9fafb;border-radius:4px;padding:12px 16px;margin:12px 0 20px\"><p style=\"margin:0 0 6px;font-weight:700;color:#111827\">記録しているもの</p><p style=\"margin:0;font-size:14px;line-height:1.8\">楽天市場の商品ページの表示価格を、1日1回記録しています。</p></div><div style=\"border-left:5px solid #d97706;background:#f9fafb;border-radius:4px;padding:12px 16px;margin:12px 0 20px\"><p style=\"margin:0 0 6px;font-weight:700;color:#111827\">分からないこと</p><ul style=\"margin:0;padding-left:20px;font-size:14px;line-height:1.8\"><li>クーポン、ポイント還元、送料を含めた実質の値段</li><li>記録を始める前の値段や、他のお店の値段</li><li>これからの値段(予測するものではありません)</li></ul></div><h3>判定のしくみ</h3><p>「底値圏」「安め」「ふつう」「高値圏」などの判定は、記録した価格の履歴だけから、決まった基準で自動的に出しています。基準は、各記事に載せています。</p>"
+  }
+ ]
+}
