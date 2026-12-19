@@ -1,0 +1,14 @@
+{
+  "job": "com.kuma.furusato-ranking",
+  "host": "Intel",
+  "schedule": [
+    "05:40",
+    "19:40"
+  ],
+  "started_at": "2026-12-19T19:40:00+09:00",
+  "finished_at": "2026-12-19T20:08:48+09:00",
+  "result": "success",
+  "exit_code": 0,
+  "pages": 3971,
+  "latest_record_date": "2026-12-19"
+}
