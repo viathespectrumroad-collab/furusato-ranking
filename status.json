@@ -1,0 +1,15 @@
+{
+  "job": "com.kuma.furusato-ranking",
+  "host": "Intel",
+  "schedule": [
+    "05:40",
+    "19:40"
+  ],
+  "started_at": "2027-01-02T19:40:00+09:00",
+  "finished_at": "2027-01-02T20:16:20+09:00",
+  "result": "failure",
+  "exit_code": 128,
+  "pages": 4055,
+  "latest_record_date": "2027-01-02",
+  "error_summary": "旅行・体験: 延べ120件 / 都道府県別の補充: 延べ2780件 / 楽天トラベル: 延べ2643軒 / 画像: 新規取得0件, 画像あり324/342 / 画像: 新規取得22件, 画像あり3345/3348 / 生成: /Users/kuma/furusato-ranking/public (4056ページ, 4428ファイル) / 商品ページ=3345 / fatal: gc is already running on machine 'Intel' pid 64169 (use --force if not)"
+}
